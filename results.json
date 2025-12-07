@@ -1,4 +1,1354 @@
 {
+  "1974A.cpp": {
+    "problem_name": "A. Phone Desktop",
+    "problem_difficulty": 800,
+    "DanielChang_experimental": {
+      "time_spent": "2:01",
+      "macros_used": 3,
+      "keystrokes_saved": 6,
+      "per_macro_counts": {
+        "I": 3
+      }
+    },
+    "jiangly": {
+      "time_spent": "1:57",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "2:34",
+      "macros_used": 6,
+      "keystrokes_saved": 119,
+      "per_macro_counts": {
+        "ll": 2,
+        "FOR": 1,
+        "binary_search": 1,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "1974B.cpp": {
+    "problem_name": "B. Symmetric Encoding",
+    "problem_difficulty": 800,
+    "DanielChang_experimental": {
+      "time_spent": "4:44",
+      "macros_used": 12,
+      "keystrokes_saved": 108,
+      "per_macro_counts": {
+        "C": 1,
+        "F": 1,
+        "H": 2,
+        "I": 4,
+        "S": 2,
+        "U": 1,
+        "V": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "2:37",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "2:22",
+      "macros_used": 9,
+      "keystrokes_saved": 156,
+      "per_macro_counts": {
+        "vi": 1,
+        "FOR": 1,
+        "len": 1,
+        "eb": 1,
+        "LB": 1,
+        "UNIQUE": 1,
+        "INT": 1,
+        "LL": 1,
+        "STR": 1
+      }
+    }
+  },
+  "1974C.cpp": {
+    "problem_name": "C. Beautiful Triple Pairs",
+    "problem_difficulty": 1400,
+    "DanielChang_experimental": {
+      "time_spent": "5:19",
+      "macros_used": 18,
+      "keystrokes_saved": 93,
+      "per_macro_counts": {
+        "A": 4,
+        "F": 2,
+        "I": 8,
+        "L": 1,
+        "M": 1,
+        "T": 1,
+        "V": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "1:34",
+      "macros_used": 1,
+      "keystrokes_saved": 6,
+      "per_macro_counts": {
+        "i64": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "1:57",
+      "macros_used": 13,
+      "keystrokes_saved": 186,
+      "per_macro_counts": {
+        "ll": 2,
+        "pi": 3,
+        "FOR": 2,
+        "mp": 3,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "1974D.cpp": {
+    "problem_name": "D. Ingenuity-2",
+    "problem_difficulty": 1400,
+    "DanielChang_experimental": {
+      "time_spent": "14:34",
+      "macros_used": 43,
+      "keystrokes_saved": 426,
+      "per_macro_counts": {
+        "F": 6,
+        "G": 2,
+        "H": 15,
+        "I": 6,
+        "N": 2,
+        "P": 1,
+        "R": 5,
+        "S": 3,
+        "V": 2,
+        "W": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "8:02",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "8:30",
+      "macros_used": 43,
+      "keystrokes_saved": 534,
+      "per_macro_counts": {
+        "ll": 6,
+        "vi": 8,
+        "FOR": 3,
+        "all": 6,
+        "eb": 10,
+        "POP": 4,
+        "INT": 1,
+        "LL": 1,
+        "STR": 1,
+        "NO": 3
+      }
+    }
+  },
+  "1974E.cpp": {
+    "problem_name": "E. Money Buys Happiness",
+    "problem_difficulty": 1800,
+    "DanielChang_experimental": {
+      "time_spent": "9:31",
+      "macros_used": 19,
+      "keystrokes_saved": 188,
+      "per_macro_counts": {
+        "E": 1,
+        "F": 3,
+        "I": 6,
+        "L": 3,
+        "V": 3,
+        "W": 1,
+        "Y": 2
+      }
+    },
+    "jiangly": {
+      "time_spent": "4:26",
+      "macros_used": 1,
+      "keystrokes_saved": 6,
+      "per_macro_counts": {
+        "i64": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "3:55",
+      "macros_used": 19,
+      "keystrokes_saved": 240,
+      "per_macro_counts": {
+        "ll": 5,
+        "infty": 1,
+        "vi": 2,
+        "FOR": 5,
+        "FOR_R": 1,
+        "len": 1,
+        "SUM": 1,
+        "chmax": 1,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "1974F.cpp": {
+    "problem_name": "F. Cutting Game",
+    "problem_difficulty": 1900,
+    "DanielChang_experimental": {
+      "time_spent": "9:29",
+      "macros_used": 25,
+      "keystrokes_saved": 144,
+      "per_macro_counts": {
+        "A": 5,
+        "C": 1,
+        "D": 1,
+        "F": 1,
+        "I": 11,
+        "L": 1,
+        "O": 1,
+        "P": 1,
+        "R": 1,
+        "U": 1,
+        "V": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "4:49",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "8:40",
+      "macros_used": 17,
+      "keystrokes_saved": 186,
+      "per_macro_counts": {
+        "ll": 4,
+        "vi": 1,
+        "vc": 1,
+        "FOR": 3,
+        "all": 2,
+        "len": 2,
+        "INT": 1,
+        "LL": 2,
+        "CHAR": 1
+      }
+    }
+  },
+  "1974G.cpp": {
+    "problem_name": "G. Money Buys Less Happiness Now",
+    "problem_difficulty": 2000,
+    "DanielChang_experimental": {
+      "time_spent": "5:56",
+      "macros_used": 8,
+      "keystrokes_saved": 32,
+      "per_macro_counts": {
+        "H": 1,
+        "I": 6,
+        "R": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "3:17",
+      "macros_used": 1,
+      "keystrokes_saved": 6,
+      "per_macro_counts": {
+        "i64": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "6:58",
+      "macros_used": 15,
+      "keystrokes_saved": 228,
+      "per_macro_counts": {
+        "ll": 3,
+        "vi": 1,
+        "FOR": 2,
+        "len": 3,
+        "eb": 1,
+        "POP": 2,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "2048A.cpp": {
+    "problem_name": "A. Kevin and Combination Lock",
+    "problem_difficulty": 800,
+    "DanielChang": {
+      "time_spent": "1:14",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "1:50",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "1:25",
+      "macros_used": 4,
+      "keystrokes_saved": 54,
+      "per_macro_counts": {
+        "FOR": 1,
+        "INT": 1,
+        "LL": 1,
+        "YES": 1
+      }
+    }
+  },
+  "2048B.cpp": {
+    "problem_name": "B. Kevin and Permutation",
+    "problem_difficulty": 900,
+    "DanielChang": {
+      "time_spent": "2:23",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "1:44",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "1:43",
+      "macros_used": 6,
+      "keystrokes_saved": 78,
+      "per_macro_counts": {
+        "ll": 1,
+        "vi": 1,
+        "FOR": 2,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2048C.cpp": {
+    "problem_name": "C. Kevin and Binary Strings",
+    "problem_difficulty": 1200,
+    "DanielChang": {
+      "time_spent": "13:41",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "3:56",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "11:03",
+      "macros_used": 13,
+      "keystrokes_saved": 159,
+      "per_macro_counts": {
+        "ll": 1,
+        "pi": 1,
+        "FOR": 4,
+        "FOR_R": 1,
+        "len": 4,
+        "INT": 1,
+        "STR": 1
+      }
+    }
+  },
+  "2048D.cpp": {
+    "problem_name": "D. Kevin and Competition Memories",
+    "problem_difficulty": 1600,
+    "DanielChang": {
+      "time_spent": "17:28",
+      "macros_used": 1,
+      "keystrokes_saved": 7,
+      "per_macro_counts": {
+        "ll": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "5:35",
+      "macros_used": 2,
+      "keystrokes_saved": 6,
+      "per_macro_counts": {
+        "i64": 1,
+        "inf": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "13:58",
+      "macros_used": 30,
+      "keystrokes_saved": 419,
+      "per_macro_counts": {
+        "ll": 10,
+        "infty": 1,
+        "vi": 3,
+        "FOR": 3,
+        "all": 2,
+        "len": 1,
+        "eb": 4,
+        "floor": 1,
+        "LB": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 2
+      }
+    }
+  },
+  "2048E.cpp": {
+    "problem_name": "E. Kevin and Bipartite Graph",
+    "problem_difficulty": 2000,
+    "DanielChang": {
+      "time_spent": "36:47",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "6:40",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "8:29",
+      "macros_used": 9,
+      "keystrokes_saved": 133,
+      "per_macro_counts": {
+        "vv": 1,
+        "FOR": 4,
+        "INT": 1,
+        "LL": 1,
+        "YES": 1,
+        "NO": 1
+      }
+    }
+  },
+  "2062A.cpp": {
+    "problem_name": "A. String",
+    "problem_difficulty": 800,
+    "DanielChang": {
+      "time_spent": "2:30",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "00:55",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "00:56",
+      "macros_used": 5,
+      "keystrokes_saved": 67,
+      "per_macro_counts": {
+        "ll": 1,
+        "FOR": 1,
+        "all": 1,
+        "INT": 1,
+        "STR": 1
+      }
+    }
+  },
+  "2062B.cpp": {
+    "problem_name": "B. Clockwork",
+    "problem_difficulty": 900,
+    "DanielChang": {
+      "time_spent": "3:10",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "2:49",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "2:15",
+      "macros_used": 11,
+      "keystrokes_saved": 165,
+      "per_macro_counts": {
+        "ll": 3,
+        "FOR": 2,
+        "chmax": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1,
+        "YES": 1,
+        "NO": 1
+      }
+    }
+  },
+  "2062C.cpp": {
+    "problem_name": "C. Cirno and Operations",
+    "problem_difficulty": 1200,
+    "DanielChang": {
+      "time_spent": "11:35",
+      "macros_used": 3,
+      "keystrokes_saved": 21,
+      "per_macro_counts": {
+        "ll": 3
+      }
+    },
+    "jiangly": {
+      "time_spent": "3:38",
+      "macros_used": 4,
+      "keystrokes_saved": 24,
+      "per_macro_counts": {
+        "i64": 4
+      }
+    },
+    "maspy": {
+      "time_spent": "2:38",
+      "macros_used": 18,
+      "keystrokes_saved": 265,
+      "per_macro_counts": {
+        "ll": 5,
+        "vi": 1,
+        "FOR": 3,
+        "len": 2,
+        "SUM": 2,
+        "chmax": 2,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "2062D.cpp": {
+    "problem_name": "D. Balanced Tree",
+    "problem_difficulty": 2200,
+    "DanielChang": {
+      "time_spent": "35:48",
+      "macros_used": 9,
+      "keystrokes_saved": 63,
+      "per_macro_counts": {
+        "ll": 9
+      }
+    },
+    "jiangly": {
+      "time_spent": "9:06",
+      "macros_used": 2,
+      "keystrokes_saved": 10,
+      "per_macro_counts": {
+        "i64": 1,
+        "i128": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "40:00",
+      "macros_used": 22,
+      "keystrokes_saved": 270,
+      "per_macro_counts": {
+        "ll": 3,
+        "i128": 3,
+        "infty": 1,
+        "pi": 1,
+        "vi": 3,
+        "FOR": 4,
+        "all": 1,
+        "len": 1,
+        "ceil": 1,
+        "SUM": 1,
+        "POP": 1,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2062E.cpp": {
+    "problem_name": "E1. The Game (Easy Version)",
+    "problem_difficulty": 2000,
+    "DanielChang": {
+      "time_spent": "30:17",
+      "macros_used": 1,
+      "keystrokes_saved": 66,
+      "per_macro_counts": {
+        "ordered_set": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "6:39",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "5:51",
+      "macros_used": 4,
+      "keystrokes_saved": 97,
+      "per_macro_counts": {
+        "FOR": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "2084A.cpp": {
+    "problem_name": "A. Max and Mod",
+    "problem_difficulty": 800,
+    "DanielChang": {
+      "time_spent": "2:19",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "4:17",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "2:11",
+      "macros_used": 5,
+      "keystrokes_saved": 71,
+      "per_macro_counts": {
+        "vi": 1,
+        "FOR": 2,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2084B.cpp": {
+    "problem_name": "B. MIN = GCD",
+    "problem_difficulty": 1100,
+    "DanielChang": {
+      "time_spent": "4:01",
+      "macros_used": 3,
+      "keystrokes_saved": 21,
+      "per_macro_counts": {
+        "ll": 3
+      }
+    },
+    "jiangly": {
+      "time_spent": "1:54",
+      "macros_used": 2,
+      "keystrokes_saved": 12,
+      "per_macro_counts": {
+        "i64": 2
+      }
+    },
+    "maspy": {
+      "time_spent": "3:03",
+      "macros_used": 10,
+      "keystrokes_saved": 159,
+      "per_macro_counts": {
+        "ll": 3,
+        "FOR": 2,
+        "all": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1,
+        "Yes": 1
+      }
+    }
+  },
+  "2084C.cpp": {
+    "problem_name": "C. You Soared Afar With Grace",
+    "problem_difficulty": 1400,
+    "DanielChang": {
+      "time_spent": "12:22",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "5:17",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "6:14",
+      "macros_used": 23,
+      "keystrokes_saved": 347,
+      "per_macro_counts": {
+        "ll": 2,
+        "pi": 1,
+        "vc": 4,
+        "FOR": 7,
+        "len": 3,
+        "eb": 2,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 2
+      }
+    }
+  },
+  "2084D.cpp": {
+    "problem_name": "D. Arcology On Permafrost",
+    "problem_difficulty": 1600,
+    "DanielChang": {
+      "time_spent": "13:44",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "20:11",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "10:43",
+      "macros_used": 13,
+      "keystrokes_saved": 192,
+      "per_macro_counts": {
+        "ll": 6,
+        "vi": 1,
+        "FOR": 3,
+        "binary_search": 1,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2084E.cpp": {
+    "problem_name": "E. Blossom",
+    "problem_difficulty": 2400,
+    "DanielChang": {
+      "time_spent": "1:03:28",
+      "macros_used": 1,
+      "keystrokes_saved": 7,
+      "per_macro_counts": {
+        "mint": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "17:23",
+      "macros_used": 1,
+      "keystrokes_saved": 10,
+      "per_macro_counts": {
+        "Z": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "17:02",
+      "macros_used": 18,
+      "keystrokes_saved": 303,
+      "per_macro_counts": {
+        "ll": 1,
+        "vc": 3,
+        "vv": 1,
+        "FOR": 9,
+        "FOR_R": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "2117A.cpp": {
+    "problem_name": "A. False Alarm",
+    "problem_difficulty": 800,
+    "DanielChang_experimental": {
+      "time_spent": "1:50",
+      "macros_used": 6,
+      "keystrokes_saved": 70,
+      "per_macro_counts": {
+        "F": 1,
+        "I": 4,
+        "X": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "1:05",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "1:30",
+      "macros_used": 12,
+      "keystrokes_saved": 217,
+      "per_macro_counts": {
+        "ll": 1,
+        "vc": 1,
+        "FOR": 2,
+        "eb": 1,
+        "MIN": 1,
+        "MAX": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1,
+        "YES": 1,
+        "Yes": 1
+      }
+    }
+  },
+  "2117B.cpp": {
+    "problem_name": "B. Shrink",
+    "problem_difficulty": 800,
+    "DanielChang_experimental": {
+      "time_spent": "1:17",
+      "macros_used": 4,
+      "keystrokes_saved": 29,
+      "per_macro_counts": {
+        "F": 1,
+        "I": 3
+      }
+    },
+    "jiangly": {
+      "time_spent": "4:19",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "2:24",
+      "macros_used": 6,
+      "keystrokes_saved": 67,
+      "per_macro_counts": {
+        "ll": 2,
+        "vi": 1,
+        "FOR": 1,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2117C.cpp": {
+    "problem_name": "C. Cool Partition",
+    "problem_difficulty": 1200,
+    "DanielChang_experimental": {
+      "time_spent": "7:42",
+      "macros_used": 15,
+      "keystrokes_saved": 56,
+      "per_macro_counts": {
+        "A": 2,
+        "F": 1,
+        "I": 9,
+        "M": 1,
+        "O": 1,
+        "V": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "1:31",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "3:35",
+      "macros_used": 15,
+      "keystrokes_saved": 202,
+      "per_macro_counts": {
+        "ll": 6,
+        "vc": 2,
+        "FOR": 3,
+        "all": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "2117D.cpp": {
+    "problem_name": "D. Retaliation",
+    "problem_difficulty": 1200,
+    "DanielChang_experimental": {
+      "time_spent": "15:04",
+      "macros_used": 12,
+      "keystrokes_saved": 161,
+      "per_macro_counts": {
+        "B": 1,
+        "F": 2,
+        "H": 1,
+        "I": 4,
+        "L": 1,
+        "U": 1,
+        "V": 1,
+        "X": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "2:40",
+      "macros_used": 2,
+      "keystrokes_saved": 12,
+      "per_macro_counts": {
+        "i64": 2
+      }
+    },
+    "maspy": {
+      "time_spent": "4:29",
+      "macros_used": 14,
+      "keystrokes_saved": 178,
+      "per_macro_counts": {
+        "ll": 1,
+        "i128": 4,
+        "FOR": 2,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1,
+        "YES": 2,
+        "NO": 2
+      }
+    }
+  },
+  "2117E.cpp": {
+    "problem_name": "E. Lost Soul",
+    "problem_difficulty": 1600,
+    "DanielChang_experimental": {
+      "time_spent": "12:16",
+      "macros_used": 19,
+      "keystrokes_saved": 201,
+      "per_macro_counts": {
+        "E": 1,
+        "F": 4,
+        "I": 7,
+        "V": 6,
+        "X": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "8:30",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "6:50",
+      "macros_used": 32,
+      "keystrokes_saved": 425,
+      "per_macro_counts": {
+        "ll": 3,
+        "vc": 2,
+        "vvc": 1,
+        "FOR": 8,
+        "len": 7,
+        "eb": 2,
+        "chmax": 5,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 2
+      }
+    }
+  },
+  "2117F.cpp": {
+    "problem_name": "F. Wildflower",
+    "problem_difficulty": 1800,
+    "DanielChang_experimental": {
+      "time_spent": "17:51",
+      "macros_used": 29,
+      "keystrokes_saved": 210,
+      "per_macro_counts": {
+        "A": 2,
+        "F": 3,
+        "H": 3,
+        "I": 12,
+        "V": 4,
+        "Z": 5
+      }
+    },
+    "jiangly": {
+      "time_spent": "11:53",
+      "macros_used": 4,
+      "keystrokes_saved": 40,
+      "per_macro_counts": {
+        "Z": 4
+      }
+    },
+    "maspy": {
+      "time_spent": "5:44",
+      "macros_used": 18,
+      "keystrokes_saved": 208,
+      "per_macro_counts": {
+        "ll": 6,
+        "vc": 1,
+        "FOR": 3,
+        "len": 1,
+        "elif": 2,
+        "eb": 1,
+        "POP": 2,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2117G.cpp": {
+    "problem_name": "G. Omg Graph",
+    "problem_difficulty": 1900,
+    "DanielChang_experimental": {
+      "time_spent": "9:26",
+      "macros_used": 25,
+      "keystrokes_saved": 114,
+      "per_macro_counts": {
+        "A": 2,
+        "G": 1,
+        "I": 16,
+        "M": 1,
+        "P": 1,
+        "V": 1,
+        "X": 1,
+        "Y": 2
+      }
+    },
+    "jiangly": {
+      "time_spent": "3:59",
+      "macros_used": 2,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {
+        "inf": 2
+      }
+    },
+    "maspy": {
+      "time_spent": "9:18",
+      "macros_used": 21,
+      "keystrokes_saved": 241,
+      "per_macro_counts": {
+        "ll": 2,
+        "infty": 2,
+        "vc": 3,
+        "vvc": 1,
+        "FOR": 5,
+        "all": 1,
+        "eb": 2,
+        "chmin": 3,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2127A.cpp": {
+    "problem_name": "A. Mix Mex Max",
+    "problem_difficulty": 800,
+    "DanielChang": {
+      "time_spent": "2:56",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "2:24",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "3:47",
+      "macros_used": 11,
+      "keystrokes_saved": 199,
+      "per_macro_counts": {
+        "ll": 1,
+        "vc": 1,
+        "FOR": 1,
+        "eb": 1,
+        "MIN": 1,
+        "MAX": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1,
+        "YES": 2
+      }
+    }
+  },
+  "2127B.cpp": {
+    "problem_name": "B. Hamiiid, Haaamid... Hamid?",
+    "problem_difficulty": 1300,
+    "DanielChang": {
+      "time_spent": "5:35",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "3:16",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "3:47",
+      "macros_used": 9,
+      "keystrokes_saved": 110,
+      "per_macro_counts": {
+        "ll": 2,
+        "FOR": 2,
+        "chmax": 2,
+        "INT": 1,
+        "LL": 1,
+        "STR": 1
+      }
+    }
+  },
+  "2127C.cpp": {
+    "problem_name": "C. Trip Shopping",
+    "problem_difficulty": 1400,
+    "DanielChang": {
+      "time_spent": "29:00",
+      "macros_used": 2,
+      "keystrokes_saved": 9,
+      "per_macro_counts": {
+        "ll": 1,
+        "inf": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "4:14",
+      "macros_used": 1,
+      "keystrokes_saved": 6,
+      "per_macro_counts": {
+        "i64": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "11:20",
+      "macros_used": 27,
+      "keystrokes_saved": 308,
+      "per_macro_counts": {
+        "ll": 12,
+        "infty": 1,
+        "vi": 1,
+        "vc": 1,
+        "pq_min": 1,
+        "FOR": 3,
+        "len": 3,
+        "chmin": 2,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "2127D.cpp": {
+    "problem_name": "D. Root was Built by Love, Broken by Destiny",
+    "problem_difficulty": 1800,
+    "DanielChang": {
+      "time_spent": "24:05",
+      "macros_used": 6,
+      "keystrokes_saved": 40,
+      "per_macro_counts": {
+        "mint": 5,
+        "N": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "6:51",
+      "macros_used": 1,
+      "keystrokes_saved": 10,
+      "per_macro_counts": {
+        "Z": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "12:02",
+      "macros_used": 17,
+      "keystrokes_saved": 139,
+      "per_macro_counts": {
+        "vc": 1,
+        "FOR": 2,
+        "len": 10,
+        "eb": 2,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2127E.cpp": {
+    "problem_name": "E. Ancient Tree",
+    "problem_difficulty": 2100,
+    "DanielChang": {
+      "time_spent": "26:51",
+      "macros_used": 1,
+      "keystrokes_saved": 7,
+      "per_macro_counts": {
+        "ll": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "9:08",
+      "macros_used": 1,
+      "keystrokes_saved": 6,
+      "per_macro_counts": {
+        "i64": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "28:01",
+      "macros_used": 20,
+      "keystrokes_saved": 264,
+      "per_macro_counts": {
+        "ll": 3,
+        "vc": 1,
+        "FOR": 3,
+        "len": 8,
+        "eb": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 2
+      }
+    }
+  },
+  "2152A.cpp": {
+    "problem_name": "A. Increase or Smash",
+    "problem_difficulty": 800,
+    "DanielChang": {
+      "time_spent": "1:24",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "1:36",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "1:30",
+      "macros_used": 6,
+      "keystrokes_saved": 142,
+      "per_macro_counts": {
+        "FOR": 1,
+        "len": 1,
+        "UNIQUE": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "2152B.cpp": {
+    "problem_name": "B. Catching the Krug",
+    "problem_difficulty": 1300,
+    "DanielChang": {
+      "time_spent": "4:17",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "9:21",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "14:49",
+      "macros_used": 19,
+      "keystrokes_saved": 227,
+      "per_macro_counts": {
+        "ll": 8,
+        "infty": 1,
+        "vi": 1,
+        "FOR": 1,
+        "eb": 4,
+        "binary_search": 1,
+        "chmin": 1,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2152C.cpp": {
+    "problem_name": "C. Triple Removal",
+    "problem_difficulty": 1400,
+    "DanielChang": {
+      "time_spent": "4:57",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "6:05",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "5:39",
+      "macros_used": 12,
+      "keystrokes_saved": 203,
+      "per_macro_counts": {
+        "ll": 1,
+        "vc": 2,
+        "FOR": 5,
+        "INT": 1,
+        "LL": 2,
+        "VEC": 1
+      }
+    }
+  },
+  "2152D.cpp": {
+    "problem_name": "D. Division Versus Addition",
+    "problem_difficulty": 1700,
+    "DanielChang": {
+      "time_spent": "22:00",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "10:59",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "17:10",
+      "macros_used": 19,
+      "keystrokes_saved": 240,
+      "per_macro_counts": {
+        "ll": 10,
+        "vi": 1,
+        "FOR": 3,
+        "ceil": 1,
+        "INT": 1,
+        "LL": 2,
+        "VEC": 1
+      }
+    }
+  },
+  "2152E.cpp": {
+    "problem_name": "E. Monotone Subsequence",
+    "problem_difficulty": 2100,
+    "DanielChang": {
+      "time_spent": "1:16:28",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "jiangly": {
+      "time_spent": "9:30",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "23:12",
+      "macros_used": 42,
+      "keystrokes_saved": 494,
+      "per_macro_counts": {
+        "ll": 1,
+        "vc": 11,
+        "FOR": 12,
+        "all": 1,
+        "len": 8,
+        "eb": 4,
+        "chmax": 1,
+        "INT": 2,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
   "2161A.cpp": {
     "problem_name": "A. Round Trip",
     "problem_difficulty": 800,
@@ -6,21 +1356,13 @@
       "time_spent": "2:44",
       "macros_used": 0,
       "keystrokes_saved": 0,
-      "per_macro_counts": {
-        "ll": 0
-      }
+      "per_macro_counts": {}
     },
-    "Jiangly": {
+    "jiangly": {
       "time_spent": "2:03",
       "macros_used": 0,
       "keystrokes_saved": 0,
-      "per_macro_counts": {
-        "i64": 0,
-        "u64": 0,
-        "u32": 0,
-        "u128": 0,
-        "i128": 0
-      }
+      "per_macro_counts": {}
     },
     "maspy": {
       "time_spent": "2:12",
@@ -28,70 +1370,10 @@
       "keystrokes_saved": 67,
       "per_macro_counts": {
         "ll": 1,
-        "u8": 0,
-        "u16": 0,
-        "u32": 0,
-        "u64": 0,
-        "i128": 0,
-        "u128": 0,
-        "f128": 0,
-        "infty": 0,
-        "pi": 0,
-        "vi": 0,
-        "vc": 0,
-        "vvc": 0,
-        "vvvc": 0,
-        "vvvvc": 0,
-        "pq_max": 0,
-        "pq_min": 0,
-        "vv": 0,
-        "vvv": 0,
-        "vvvv": 0,
         "FOR": 1,
-        "FOR_R": 0,
-        "all": 0,
-        "len": 0,
-        "elif": 0,
-        "eb": 0,
-        "mp": 0,
-        "mt": 0,
-        "fi": 0,
-        "se": 0,
-        "stoi": 0,
-        "popcnt": 0,
-        "popcnt_sgn": 0,
-        "topbit": 0,
-        "lowbit": 0,
-        "kth_bit": 0,
-        "has_kth_bit": 0,
-        "floor": 0,
-        "ceil": 0,
-        "bmod": 0,
-        "divmod": 0,
-        "SUM": 0,
-        "MIN": 0,
-        "MAX": 0,
-        "LB": 0,
-        "UB": 0,
-        "UNIQUE": 0,
-        "POP": 0,
-        "binary_search": 0,
-        "binary_search_real": 0,
-        "chmax": 0,
-        "chmin": 0,
         "INT": 1,
         "LL": 1,
-        "U32": 0,
-        "U64": 0,
-        "STR": 1,
-        "CHAR": 0,
-        "DBL": 0,
-        "VEC": 0,
-        "VV": 0,
-        "YES": 0,
-        "NO": 0,
-        "Yes": 0,
-        "No": 0
+        "STR": 1
       }
     }
   },
@@ -102,20 +1384,14 @@
       "time_spent": "7:26",
       "macros_used": 0,
       "keystrokes_saved": 0,
-      "per_macro_counts": {
-        "ll": 0
-      }
+      "per_macro_counts": {}
     },
-    "Jiangly": {
+    "jiangly": {
       "time_spent": "5:12",
-      "macros_used": 0,
+      "macros_used": 4,
       "keystrokes_saved": 0,
       "per_macro_counts": {
-        "i64": 0,
-        "u64": 0,
-        "u32": 0,
-        "u128": 0,
-        "i128": 0
+        "inf": 4
       }
     },
     "maspy": {
@@ -124,70 +1400,14 @@
       "keystrokes_saved": 311,
       "per_macro_counts": {
         "ll": 3,
-        "u8": 0,
-        "u16": 0,
-        "u32": 0,
-        "u64": 0,
-        "i128": 0,
-        "u128": 0,
-        "f128": 0,
-        "infty": 0,
-        "pi": 0,
-        "vi": 0,
-        "vc": 0,
-        "vvc": 0,
-        "vvvc": 0,
-        "vvvvc": 0,
-        "pq_max": 0,
-        "pq_min": 0,
         "vv": 1,
-        "vvv": 0,
-        "vvvv": 0,
         "FOR": 10,
-        "FOR_R": 0,
         "all": 1,
-        "len": 0,
-        "elif": 0,
-        "eb": 0,
-        "mp": 0,
-        "mt": 0,
-        "fi": 0,
-        "se": 0,
-        "stoi": 0,
-        "popcnt": 0,
-        "popcnt_sgn": 0,
-        "topbit": 0,
-        "lowbit": 0,
-        "kth_bit": 0,
-        "has_kth_bit": 0,
-        "floor": 0,
-        "ceil": 0,
-        "bmod": 0,
-        "divmod": 0,
-        "SUM": 0,
-        "MIN": 0,
-        "MAX": 0,
-        "LB": 0,
-        "UB": 0,
-        "UNIQUE": 0,
-        "POP": 0,
-        "binary_search": 0,
-        "binary_search_real": 0,
-        "chmax": 0,
-        "chmin": 0,
         "INT": 1,
         "LL": 1,
-        "U32": 0,
-        "U64": 0,
         "STR": 1,
-        "CHAR": 0,
-        "DBL": 0,
-        "VEC": 0,
-        "VV": 0,
         "YES": 3,
-        "NO": 1,
-        "Yes": 0,
-        "No": 0
+        "NO": 1
       }
     }
   },
@@ -207,83 +1427,273 @@
       "macros_used": 3,
       "keystrokes_saved": 18,
       "per_macro_counts": {
-        "i64": 3,
-        "u64": 0,
-        "u32": 0,
-        "u128": 0,
-        "i128": 0
+        "i64": 3
       }
     },
     "maspy": {
       "time_spent": "6:36",
       "macros_used": 24,
-      "keystrokes_saved": 358,
+      "keystrokes_saved": 360,
       "per_macro_counts": {
         "ll": 8,
-        "u8": 0,
-        "u16": 0,
-        "u32": 0,
-        "u64": 0,
-        "i128": 0,
-        "u128": 0,
-        "f128": 0,
-        "infty": 0,
-        "pi": 0,
         "vi": 2,
-        "vc": 0,
-        "vvc": 0,
-        "vvvc": 0,
-        "vvvvc": 0,
-        "pq_max": 0,
-        "pq_min": 0,
-        "vv": 0,
-        "vvv": 0,
-        "vvvv": 0,
         "FOR": 2,
-        "FOR_R": 0,
         "all": 1,
-        "len": 0,
-        "elif": 0,
         "eb": 4,
-        "mp": 0,
-        "mt": 0,
-        "fi": 0,
-        "se": 0,
-        "stoi": 0,
-        "popcnt": 0,
-        "popcnt_sgn": 0,
-        "topbit": 0,
-        "lowbit": 0,
-        "kth_bit": 0,
-        "has_kth_bit": 0,
-        "floor": 0,
-        "ceil": 0,
-        "bmod": 0,
-        "divmod": 0,
         "SUM": 2,
-        "MIN": 0,
-        "MAX": 0,
-        "LB": 0,
-        "UB": 0,
-        "UNIQUE": 0,
         "POP": 2,
-        "binary_search": 0,
-        "binary_search_real": 0,
-        "chmax": 0,
-        "chmin": 0,
         "INT": 1,
         "LL": 1,
-        "U32": 0,
-        "U64": 0,
-        "STR": 0,
-        "CHAR": 0,
-        "DBL": 0,
-        "VEC": 1,
-        "VV": 0,
-        "YES": 0,
-        "NO": 0,
-        "Yes": 0,
-        "No": 0
+        "VEC": 1
+      }
+    }
+  },
+  "2161D.cpp": {
+    "problem_name": "D. Locked Out",
+    "problem_difficulty": 2100,
+    "DanielChang": {
+      "time_spent": "21:05",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "Jiangly": {
+      "time_spent": "5:19",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "6:47",
+      "macros_used": 24,
+      "keystrokes_saved": 309,
+      "per_macro_counts": {
+        "ll": 5,
+        "vc": 2,
+        "vvc": 1,
+        "FOR": 4,
+        "FOR_R": 2,
+        "len": 2,
+        "eb": 2,
+        "chmax": 3,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "2161E.cpp": {
+    "problem_name": "E. Left is Always Right",
+    "problem_difficulty": 2400,
+    "DanielChang": {
+      "time_spent": "47:05",
+      "macros_used": 1,
+      "keystrokes_saved": 7,
+      "per_macro_counts": {
+        "mint": 1
+      }
+    },
+    "Jiangly": {
+      "time_spent": "16:42",
+      "macros_used": 1,
+      "keystrokes_saved": 10,
+      "per_macro_counts": {
+        "Z": 1
+      }
+    },
+    "maspy": {
+      "time_spent": "51:59",
+      "macros_used": 20,
+      "keystrokes_saved": 250,
+      "per_macro_counts": {
+        "ll": 5,
+        "vc": 4,
+        "FOR": 7,
+        "FOR_R": 1,
+        "INT": 1,
+        "LL": 1,
+        "STR": 1
+      }
+    }
+  },
+  "2173A.cpp": {
+    "problem_name": "A. Sleeping Through Classes",
+    "problem_difficulty": 800,
+    "DanielChang_experimental": {
+      "time_spent": "3:08",
+      "macros_used": 5,
+      "keystrokes_saved": 34,
+      "per_macro_counts": {
+        "F": 1,
+        "I": 3,
+        "S": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "3:10",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "1:57",
+      "macros_used": 8,
+      "keystrokes_saved": 117,
+      "per_macro_counts": {
+        "ll": 1,
+        "FOR": 2,
+        "FOR_R": 1,
+        "all": 1,
+        "INT": 1,
+        "LL": 1,
+        "STR": 1
+      }
+    }
+  },
+  "2173B.cpp": {
+    "problem_name": "B. Niko's Tactical Cards",
+    "problem_difficulty": 1000,
+    "DanielChang_experimental": {
+      "time_spent": "2:54",
+      "macros_used": 11,
+      "keystrokes_saved": 106,
+      "per_macro_counts": {
+        "F": 3,
+        "I": 4,
+        "L": 3,
+        "V": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "2:28",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "2:54",
+      "macros_used": 14,
+      "keystrokes_saved": 224,
+      "per_macro_counts": {
+        "ll": 8,
+        "FOR": 2,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 2
+      }
+    }
+  },
+  "2173C.cpp": {
+    "problem_name": "C. Kanade's Perfect Multiples",
+    "problem_difficulty": 1400,
+    "DanielChang_experimental": {
+      "time_spent": "15:32",
+      "macros_used": 18,
+      "keystrokes_saved": 212,
+      "per_macro_counts": {
+        "B": 2,
+        "F": 3,
+        "G": 1,
+        "H": 2,
+        "I": 6,
+        "U": 1,
+        "V": 2,
+        "X": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "5:31",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "6:16",
+      "macros_used": 16,
+      "keystrokes_saved": 237,
+      "per_macro_counts": {
+        "ll": 3,
+        "vi": 2,
+        "FOR": 3,
+        "len": 3,
+        "eb": 1,
+        "UNIQUE": 1,
+        "INT": 1,
+        "LL": 1,
+        "VEC": 1
+      }
+    }
+  },
+  "2173D.cpp": {
+    "problem_name": "D. Taiga's Carry Chains",
+    "problem_difficulty": 1900,
+    "DanielChang_experimental": {
+      "time_spent": "28:23",
+      "macros_used": 26,
+      "keystrokes_saved": 202,
+      "per_macro_counts": {
+        "F": 3,
+        "I": 8,
+        "L": 1,
+        "N": 5,
+        "V": 6,
+        "X": 1,
+        "Y": 2
+      }
+    },
+    "jiangly": {
+      "time_spent": "15:12",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "5:40",
+      "macros_used": 19,
+      "keystrokes_saved": 192,
+      "per_macro_counts": {
+        "ll": 7,
+        "pi": 2,
+        "FOR": 1,
+        "popcnt": 4,
+        "chmin": 3,
+        "INT": 1,
+        "LL": 1
+      }
+    }
+  },
+  "2173E.cpp": {
+    "problem_name": "E. Shiro's Mirror Duel",
+    "problem_difficulty": 2200,
+    "DanielChang_experimental": {
+      "time_spent": "38:56",
+      "macros_used": 15,
+      "keystrokes_saved": 114,
+      "per_macro_counts": {
+        "A": 2,
+        "F": 2,
+        "I": 9,
+        "V": 1,
+        "X": 1
+      }
+    },
+    "jiangly": {
+      "time_spent": "16:26",
+      "macros_used": 0,
+      "keystrokes_saved": 0,
+      "per_macro_counts": {}
+    },
+    "maspy": {
+      "time_spent": "11:56",
+      "macros_used": 13,
+      "keystrokes_saved": 177,
+      "per_macro_counts": {
+        "ll": 6,
+        "vc": 1,
+        "FOR": 2,
+        "INT": 2,
+        "LL": 1,
+        "VEC": 1
       }
     }
   }

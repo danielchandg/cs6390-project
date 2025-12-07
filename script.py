@@ -27,7 +27,7 @@ def parse_problem_header(text):
 
     for line in text.splitlines():
         line = line.strip()
-        if line.startswith("// problem:"):
+        if line.startswith("// problem:") or line.startswith("// Problem:"):
             problem_name = line.split(":", 1)[1].strip()
         elif line.startswith("// Problem difficulty:"):
             difficulty = int(line.split(":", 1)[1].strip())
@@ -218,7 +218,8 @@ def analyze_submission(code, author, macro_map):
         # Count word-boundary uses of the macro name
         pattern = r"\b" + re.escape(name) + r"\b"
         uses = len(re.findall(pattern, code_no_defs))
-        per_macro_counts[name] = uses
+        if uses > 0:
+            per_macro_counts[name] = uses
         total_uses += uses
 
         # Simple keystrokes saved heuristic
@@ -289,6 +290,8 @@ def analyze_directory(submissions_dir, macro_map):
     """
     results = {}
     for fname in sorted(os.listdir(submissions_dir)):
+        if "template" in fname:
+            continue
         full_path = os.path.join(submissions_dir, fname)
         if not os.path.isfile(full_path):
             continue

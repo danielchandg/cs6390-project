@@ -1,13 +1,20 @@
 {
     "DanielChang": {
-        "ll": "long long"
+        "ll": "long long",
+        "mint": "modint<MOD>",
+        "inf": "1e9+7",
+        "N": "200005",
+        "ordered_set": "tree<ll, null_type, less<ll>, rb_tree_tag, tree_order_statistics_node_update>"
     },
     "jiangly": {
         "i64": "long long",
         "u64": "unsigned long long",
         "u32": "unsigned",
         "u128": "unsigned __int128",
-        "i128": "__int128"
+        "i128": "__int128",
+        "Z": "modint<MOD>",
+        "inf": "1E9",
+        "maxn": "5e5 + 12"
     },
     "maspy": {
         "ll": "long long",
@@ -19,8 +26,8 @@
         "u128": "unsigned __int128",
         "f128": "__float128",
         "infty": "1'010'000'000",
-        "pi": "pair<ll, ll>",
-        "vi": "vector<ll>",
+        "pi": "pair<int, int>",
+        "vi": "vector<int>",
         "vc": "vector<T>",
         "vvc": "vector<vector<T>>",
         "vvvc": "vector<vector<vector<T>>>",
@@ -33,7 +40,7 @@
         "FOR": "for(ll i=0; i<n; i++)",
         "FOR_R": "for(ll i=n-1; i>=0; i--)",
         "all": "begin(v), end(v)",
-        "len": "(ll)(v).size()",
+        "len": "v.size()",
         "elif": "else if",
         "eb": "emplace_back",
         "mp": "make_pair",
@@ -75,5 +82,33 @@
         "NO": "print(\"NO\");",
         "Yes": "print(\"Yes\");",
         "No": "print(\"No\");"
+    },
+    "DanielChang_experimental": {
+        "A": "auto",
+        "B": "bool",
+        "C": "char",
+        "D": "double",
+        "E": "for(int i = n-1; i>=0; i--)",
+        "F": "for(int i = 0; i<n; i++)",
+        "G": "x.begin(), x.end()",
+        "H": "x.size()",
+        "I": "int",
+        "J": "*min_element(x.begin(), x.end())",
+        "K": "*max_element(x.begin(), x.end())",
+        "L": "long long",
+        "M": "map",
+        "N": "1000005",
+        "O": "set",
+        "P": "pair",
+        "Q": "queue",
+        "R": "priority_queue",
+        "S": "string",
+        "T": "tuple",
+        "U": "sort(all(A)), A.erase(unique(all(A)), A.end())",
+        "V": "vector",
+        "W": "accumulate(x.begin(), x.end(), 0)",
+        "X": "ios::sync_with_stdio(false); cin.tie(0);",
+        "Y": "2e18+5",
+        "Z": "mint<998244353>"
     }
 }
