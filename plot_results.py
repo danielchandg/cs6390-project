@@ -1,9 +1,7 @@
 import json
-import math
-from collections import Counter, defaultdict
+from collections import Counter
 
 import matplotlib.pyplot as plt
-
 
 RESULTS_PATH = "results.json"
 
@@ -13,13 +11,12 @@ def parse_time_to_minutes(t: str) -> float:
     Parse time strings like:
       'MM:SS'       e.g. '2:44'
       'H:MM:SS'     e.g. '1:03:28'
-      '00:55'       etc.
     Return total time in minutes (float).
     """
     parts = t.split(":")
     if len(parts) == 2:
-        m, s = parts
         h = 0
+        m, s = parts
     elif len(parts) == 3:
         h, m, s = parts
     else:
@@ -33,139 +30,101 @@ def parse_time_to_minutes(t: str) -> float:
 
 def collect_data(results):
     """
-    Build data structures for plotting and macro frequency counting.
+    Build data structures for the 4 users across all problems.
+
     Returns:
-      group1_data, group2_data, macro_counter
-    where each group_data is:
-      {
-        'time': {user: {'x': [], 'y': []}},
-        'macros': {user: {'x': [], 'y': []}},
-        'keystrokes': {user: {'x': [], 'y': []}},
-      }
+      metrics: dict[user][metric] = {'x': [], 'y': []}
+               metric in {'time', 'macros', 'keystrokes'}
+      macro_counter: Counter of macro-name -> total uses
     """
-    # Users for each group (canonical names)
-    group1_users = ["DanielChang", "jiangly", "maspy"]
-    group2_users = ["DanielChang_experimental", "jiangly", "maspy"]
+    users = ["jiangly", "maspy", "DanielChang", "DanielChang_experimental"]
 
-    # Initialize containers
-    def empty_group(users):
-        return {
-            "time": {u: {"x": [], "y": []} for u in users},
-            "macros": {u: {"x": [], "y": []} for u in users},
-            "keystrokes": {u: {"x": [], "y": []} for u in users},
+    # Initialize
+    metrics = {
+        u: {
+            "time": {"x": [], "y": []},
+            "macros": {"x": [], "y": []},
+            "keystrokes": {"x": [], "y": []},
         }
+        for u in users
+    }
 
-    group1_data = empty_group(group1_users)
-    group2_data = empty_group(group2_users)
-
-    # Macro frequency across everything
     macro_counter = Counter()
 
     for fname, pdata in results.items():
         diff = pdata.get("problem_difficulty")
         if diff is None:
-            continue
+            raise ValueError(f"Missing problem_difficulty for {fname}")
 
-        # ---- group 1: DanielChang, jiangly, maspy ----
-        if "DanielChang" in pdata:
-            for raw_user in ["DanielChang", "jiangly", "Jiangly", "maspy"]:
-                if raw_user not in pdata:
-                    continue
-                # Canonicalize 'Jiangly' -> 'jiangly'
-                user = "jiangly" if raw_user.lower() == "jiangly" else raw_user
-                if user not in group1_users:
-                    continue
+        # We'll look for any of the four users in this problem
+        # Canonicalize 'Jiangly' -> 'jiangly'
+        for raw_user in [
+            "jiangly",
+            "Jiangly",
+            "maspy",
+            "DanielChang",
+            "DanielChang_experimental",
+        ]:
+            if raw_user not in pdata:
+                continue
 
-                entry = pdata[raw_user]
+            user = "jiangly" if raw_user.lower() == "jiangly" else raw_user
+            if user not in metrics:
+                raise ValueError(f"Unexpected user {user} in {fname}")
+
+            entry = pdata[raw_user]
+            try:
                 t_min = parse_time_to_minutes(entry["time_spent"])
-                macros_used = entry["macros_used"]
-                keystrokes_saved = entry["keystrokes_saved"]
+            except Exception as e:
+                raise ValueError(f"Error parsing time for {fname}, {user}: {e}")
 
-                group1_data["time"][user]["x"].append(diff)
-                group1_data["time"][user]["y"].append(t_min)
+            macros_used = entry["macros_used"]
+            keystrokes_saved = entry["keystrokes_saved"]
 
-                group1_data["macros"][user]["x"].append(diff)
-                group1_data["macros"][user]["y"].append(macros_used)
+            metrics[user]["time"]["x"].append(diff)
+            metrics[user]["time"]["y"].append(t_min)
 
-                group1_data["keystrokes"][user]["x"].append(diff)
-                group1_data["keystrokes"][user]["y"].append(keystrokes_saved)
+            metrics[user]["macros"]["x"].append(diff)
+            metrics[user]["macros"]["y"].append(macros_used)
 
-                # Count macros
-                for macro_name, count in entry.get("per_macro_counts", {}).items():
-                    macro_counter[macro_name] += count
+            metrics[user]["keystrokes"]["x"].append(diff)
+            metrics[user]["keystrokes"]["y"].append(keystrokes_saved)
 
-        # ---- group 2: DanielChang_experimental, jiangly, maspy ----
-        if "DanielChang_experimental" in pdata:
-            for raw_user in [
-                "DanielChang_experimental",
-                "jiangly",
-                "Jiangly",
-                "maspy",
-            ]:
-                if raw_user not in pdata:
-                    continue
-                user = (
-                    "jiangly"
-                    if raw_user.lower() == "jiangly"
-                    else raw_user
-                )
-                if user not in group2_users:
-                    continue
+            # Accumulate macro frequencies
+            for macro_name, count in entry.get("per_macro_counts", {}).items():
+                macro_counter[macro_name] += count
 
-                entry = pdata[raw_user]
-                t_min = parse_time_to_minutes(entry["time_spent"])
-                macros_used = entry["macros_used"]
-                keystrokes_saved = entry["keystrokes_saved"]
-
-                group2_data["time"][user]["x"].append(diff)
-                group2_data["time"][user]["y"].append(t_min)
-
-                group2_data["macros"][user]["x"].append(diff)
-                group2_data["macros"][user]["y"].append(macros_used)
-
-                group2_data["keystrokes"][user]["x"].append(diff)
-                group2_data["keystrokes"][user]["y"].append(keystrokes_saved)
-
-                # Count macros
-                for macro_name, count in entry.get("per_macro_counts", {}).items():
-                    macro_counter[macro_name] += count
-
-    return group1_data, group2_data, macro_counter
+    return metrics, macro_counter
 
 
-def make_scatter(group_data, group_name, metric_key, ylabel, filename):
+def make_scatter_all(metrics, metric_key, ylabel, filename):
     """
-    group_data: one of group1_data / group2_data
+    metrics: dict[user][metric] = {'x': [], 'y': []}
     metric_key: 'time', 'macros', or 'keystrokes'
-    ylabel: Y-axis label string
-    filename: file to save plot as
     """
-    metric_data = group_data[metric_key]
+    plt.figure()
 
-    plt.figure(figsize=(8, 5))
     colors = {
-        # these will only be used for users that exist in this group
         "DanielChang": "tab:blue",
-        "DanielChang_experimental": "tab:blue",
+        "DanielChang_experimental": "tab:purple",
         "jiangly": "tab:orange",
         "maspy": "tab:green",
     }
 
-    for user, series in metric_data.items():
-        if not series["x"]:
-            continue
-        plt.scatter(
-            series["x"],
-            series["y"],
-            label=user,
-            color=colors.get(user, None),
-        )
+    for user, m in metrics.items():
+        xs = m[metric_key]["x"]
+        ys = m[metric_key]["y"]
+        if not xs:
+            raise ValueError(f"No data for user {user} and metric {metric_key}")
+        plt.scatter(xs, ys, label=user, color=colors.get(user))
 
     plt.xlabel("Problem Difficulty")
     plt.ylabel(ylabel)
-    plt.title(f"{group_name}: Difficulty vs {ylabel}")
+    plt.title(f"Problem Difficulty vs {ylabel}", wrap=True)
+
     plt.legend()
-    plt.tight_layout(rect=[0, 0, 1, 0.9])
+    # leave a bit more space for the title
+    plt.tight_layout()
     plt.savefig(filename, dpi=200)
 
 
@@ -174,58 +133,33 @@ def main():
     with open(RESULTS_PATH, "r", encoding="utf-8") as f:
         results = json.load(f)
 
-    group1_data, group2_data, macro_counter = collect_data(results)
+    metrics, macro_counter = collect_data(results)
 
-    # ---- Group 1 plots: DanielChang / jiangly / maspy ----
-    make_scatter(
-        group1_data,
-        "Group 1 (DanielChang / jiangly / maspy)",
-        "time",
-        "Time Spent (minutes)",
-        "group1_difficulty_vs_time.png",
-    )
-    make_scatter(
-        group1_data,
-        "Group 1 (DanielChang / jiangly / maspy)",
-        "macros",
-        "Macros Used",
-        "group1_difficulty_vs_macros.png",
-    )
-    make_scatter(
-        group1_data,
-        "Group 1 (DanielChang / jiangly / maspy)",
-        "keystrokes",
-        "Keystrokes Saved",
-        "group1_difficulty_vs_keystrokes.png",
+    # 1) Difficulty vs time spent
+    make_scatter_all(
+        metrics,
+        metric_key="time",
+        ylabel="Time Spent (minutes)",
+        filename="difficulty_vs_time_all_users.png",
     )
 
-    # ---- Group 2 plots: DanielChang_experimental / jiangly / maspy ----
-    make_scatter(
-        group2_data,
-        "Group 2 (DanielChang_experimental / jiangly / maspy)",
-        "time",
-        "Time Spent (minutes)",
-        "group2_difficulty_vs_time.png",
-    )
-    make_scatter(
-        group2_data,
-        "Group 2 (DanielChang_experimental / jiangly / maspy)",
-        "macros",
-        "Macros Used",
-        "group2_difficulty_vs_macros.png",
-    )
-    make_scatter(
-        group2_data,
-        "Group 2 (DanielChang_experimental / jiangly / maspy)",
-        "keystrokes",
-        "Keystrokes Saved",
-        "group2_difficulty_vs_keystrokes.png",
+    # 2) Difficulty vs macros used
+    make_scatter_all(
+        metrics,
+        metric_key="macros",
+        ylabel="Macros Used",
+        filename="difficulty_vs_macros_all_users.png",
     )
 
-    # Show plots (optional; comment out if you only want files)
-    # plt.show()
+    # 3) Difficulty vs keystrokes saved
+    make_scatter_all(
+        metrics,
+        metric_key="keystrokes",
+        ylabel="Keystrokes Saved",
+        filename="difficulty_vs_keystrokes_all_users.png",
+    )
 
-    # ---- Print most frequently used macros ----
+    # Print most frequently used macros
     print("Most frequently used macros (sorted by total uses):")
     for macro, count in macro_counter.most_common():
         print(f"{macro}: {count}")
